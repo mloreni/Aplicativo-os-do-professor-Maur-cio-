@@ -1,0 +1,7 @@
+{
+  "name": "OS PRO do professor mauricio",
+  "description": "Sistema avançado de gestão de ordens de serviço e orçamentos para alunos do Prof. Maurício Cardoso, com assistência de IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
